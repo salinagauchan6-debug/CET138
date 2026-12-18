@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Demo</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(160deg, #eef2ff, #fdf2f8 50%, #fffbeb);
+            background-attachment: fixed;
+            color: #1f2937;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header a {
+            color: white;
+            font-weight: 600;
+        }
+
+        main {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 10px 20px 30px;
+        }
+
+        section {
+            background: white;
+            padding: 15px 22px 22px;
+            margin: 22px 0;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(99, 102, 241, 0.2);
+        }
+
+        section h2 {
+            margin-top: 0;
+            padding-bottom: 6px;
+            border-bottom: 4px solid #f59e0b;
+            color: #4f46e5;
+        }
+
+        button {
+            padding: 9px 18px;
+            margin: 3px;
+            cursor: pointer;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.07);
+        }
+
+        input {
+            padding: 8px;
+            margin: 3px 0 2px;
+            border: 2px solid #c4b5fd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #f59e0b;
+        }
+
+        #count {
+            font-size: 3.5rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .error {
+            color: #dc2626;
+            font-size: 0.9rem;
+            display: block;
+            min-height: 1.3em;
+        }
+
+        #result {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px 14px;
+            margin: 6px 0;
+            background: #ede9fe;
+            border-radius: 10px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+
+        li:hover {
+            background: #fef3c7;
+        }
+
+        li.done {
+            text-decoration: line-through;
+            color: #888;
+            background: #e5e7eb;
+        }
+
+        footer {
+            background: #1e1b4b;
+            color: white;
+            text-align: center;
+            padding: 16px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>JavaScript Demo</h1>
+        <a href="../javascript.html">&larr; Back to JavaScript section</a>
+    </header>
+
+    <main>
+        <!-- Demo 1: Counter -->
+        <section>
+            <h2>1. Counter (events and DOM)</h2>
+            <div id="count">0</div>
+            <div style="text-align:center">
+                <button id="minus">- 1</button>
+                <button id="plus">+ 1</button>
+                <button id="reset">Reset</button>
+            </div>
+        </section>
+
+        <!-- Demo 2: Form validation -->
+        <section>
+            <h2>2. Form validation</h2>
+            <form id="signupForm" novalidate>
+                <label for="name">Name (at least 3 characters)</label><br>
+                <input type="text" id="name">
+                <span class="error" id="nameError"></span>
+
+                <label for="email">Email</label><br>
+                <input type="text" id="email">
+                <span class="error" id="emailError"></span>
+
+                <label for="password">Password (at least 6 characters)</label><br>
+                <input type="password" id="password">
+                <span class="error" id="passwordError"></span>
+
+                <button type="submit">Sign up</button>
+            </form>
+            <p id="result"></p>
+        </section>
+
+        <!-- Demo 3: To-do list -->
+        <section>
+            <h2>3. To-do list (arrays and DOM)</h2>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button id="addTask">Add</button>
+            <p id="taskCount"></p>
+            <ul id="taskList"></ul>
+            <small>Click a task to mark it done. Click Delete to remove it.</small>
+        </section>
+    </main>
+
+    <footer>
+        <p>JavaScript demo for CET138 | Salina Gauchan | BJ29HP</p>
+    </footer>
+
+    <!-- Script goes at the end so the HTML elements exist before the code runs -->
+    <script src="javascript-demo.js"></script>
+</body>
+
+</html>

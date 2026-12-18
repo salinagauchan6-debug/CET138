@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack | My Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles used only on this page */
+        .layers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .layer {
+            color: white;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .layer h4 {
+            margin: 0 0 8px;
+            font-size: 1.2rem;
+        }
+
+        .layer p {
+            margin: 0;
+        }
+
+        .front {
+            background: linear-gradient(135deg, #0ea5e9, #6366f1);
+        }
+
+        .back {
+            background: linear-gradient(135deg, #f97316, #f59e0b);
+        }
+
+        .data {
+            background: linear-gradient(135deg, #14b8a6, #22c55e);
+        }
+
+        .diagram {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .diagram .box {
+            padding: 14px 20px;
+            border-radius: 12px;
+            color: white;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .diagram .arrow {
+            font-size: 1.8rem;
+            color: #ec4899;
+            font-weight: bold;
+        }
+
+        #flow {
+            list-style: none;
+            padding: 0;
+            counter-reset: step;
+        }
+
+        #flow li {
+            counter-increment: step;
+            padding: 10px 14px 10px 50px;
+            margin: 8px 0;
+            background: #f5f3ff;
+            border-radius: 10px;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        #flow li::before {
+            content: counter(step);
+            position: absolute;
+            left: 12px;
+            top: 9px;
+            width: 28px;
+            height: 28px;
+            line-height: 28px;
+            text-align: center;
+            border-radius: 50%;
+            background: #6366f1;
+            color: white;
+            font-weight: bold;
+        }
+
+        #flow li.active {
+            background: #fef3c7;
+            font-weight: bold;
+            transform: translateX(10px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        #flow li.active::before {
+            background: #f59e0b;
+        }
+
+        #nextBtn {
+            padding: 10px 22px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            transition: transform 0.2s;
+        }
+
+        #nextBtn:hover {
+            transform: scale(1.07);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Salina Gauchan - Full Stack Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="full-stack.html" class="active">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>What is Full Stack Development?</h2>
+        <p>
+            Full stack development means building both the part of a web application
+            that users see and interact with (the front end) and the part that runs
+            behind the scenes (the back end and the database). A full stack developer
+            understands every layer, so they can build a complete working application
+            from the user interface down to where the data is stored.
+        </p>
+
+        <h3>The three layers</h3>
+        <div class="layers">
+            <div class="layer front">
+                <h4>Front end</h4>
+                <p>Everything that runs in the user's browser. Built with HTML (structure), CSS (styling) and JavaScript
+                    (behaviour). Frameworks like Bootstrap help build it faster.</p>
+            </div>
+            <div class="layer back">
+                <h4>Back end</h4>
+                <p>The server-side code that receives requests, applies the logic, handles accounts and security, and
+                    talks to the database. Examples: Node.js, PHP, Python, C#.</p>
+            </div>
+            <div class="layer data">
+                <h4>Database</h4>
+                <p>Where the application's data is stored permanently, such as users, products or orders. Examples:
+                    MySQL, PostgreSQL, MongoDB.</p>
+            </div>
+        </div>
+
+        <h3>Diagram: how the layers connect</h3>
+        <div class="diagram">
+            <div class="box front">Browser<br><small>Front end</small></div>
+            <span class="arrow">&harr;</span>
+            <div class="box back">Server<br><small>Back end</small></div>
+            <span class="arrow">&harr;</span>
+            <div class="box data">Database<br><small>Stored data</small></div>
+        </div>
+        <p>
+            The browser never talks to the database directly. It sends requests to the
+            server, and the server decides what data to fetch or save. This keeps the
+            data secure and the logic in one controlled place.
+        </p>
+
+        <h3>Demo: following a request through the stack</h3>
+        <p>
+            Click the button to step through what happens when a user opens a page
+            that shows data from a database.
+        </p>
+        <ol id="flow">
+            <li>The user clicks a link or submits a form in the browser.</li>
+            <li>The browser sends an HTTP request to the server.</li>
+            <li>The back end processes the request and asks the database for data.</li>
+            <li>The database finds the data and returns it to the back end.</li>
+            <li>The server sends a response (HTML, CSS, JavaScript or JSON) back to the browser.</li>
+            <li>The browser displays the result to the user.</li>
+        </ol>
+        <button id="nextBtn">Show next step</button>
+
+        <h4>How this demo works</h4>
+        <p>
+            The six steps are a normal HTML ordered list. A small JavaScript script
+            keeps track of which step is current. Each time the button is clicked, it
+            removes the highlight from the previous step, moves to the next one, and
+            adds the highlight class to it. After step six it loops back to step one.
+            This is an example of JavaScript responding to a click event and changing
+            the page through the DOM.
+        </p>
+
+        <h3>Example: logging in to a website</h3>
+        <ul>
+            <li><strong>Front end:</strong> the user types their email and password into a login form and clicks Submit.
+                JavaScript can check that the fields are not empty before sending anything.</li>
+            <li><strong>Back end:</strong> the server receives the details, checks them against the stored account and,
+                if they match, starts a session so the user stays logged in.</li>
+            <li><strong>Database:</strong> holds the user records. The back end asks it to find the user with that email
+                and return the stored (hashed) password for comparison.</li>
+        </ul>
+
+        <h3>Common stacks</h3>
+        <ul>
+            <li><strong>MERN:</strong> MongoDB, Express, React, Node.js. JavaScript is used everywhere.</li>
+            <li><strong>LAMP:</strong> Linux, Apache, MySQL, PHP. A long-established stack that powers many websites.
+            </li>
+        </ul>
+
+        <h3>Where this portfolio fits</h3>
+        <p>
+            So far in this module I have focused on the front end: HTML for structure,
+            CSS and Bootstrap for design and layout, and JavaScript for interactivity.
+            These are the foundation of full stack development, because every back end
+            and database ultimately serves a front end that people use in a browser.
+        </p>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development | Salina Gauchan | BJ29HP</p>
+    </footer>
+
+    <script>
+        const steps = document.querySelectorAll('#flow li');
+        const button = document.getElementById('nextBtn');
+        let current = -1;
+
+        button.addEventListener('click', function () {
+            if (current >= 0) {
+                steps[current].classList.remove('active');
+            }
+            current = (current + 1) % steps.length;
+            steps[current].classList.add('active');
+        });
+    </script>
+</body>
+
+</html>

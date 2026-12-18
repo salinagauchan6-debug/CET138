@@ -1,0 +1,132 @@
+/* CSS variables: define colours once, reuse everywhere */
+:root {
+    --main-color: #0f766e;
+    --accent-color: #f59e0b;
+    --pink: #ec4899;
+    --light-bg: #f0fdfa;
+}
+
+/* Element selectors */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: var(--light-bg);
+    color: #222;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+}
+
+header {
+    background: linear-gradient(135deg, var(--main-color), #0ea5e9);
+    color: white;
+    padding: 20px;
+}
+
+/* Descendant selector + Flexbox navigation */
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 14px;
+    border: 1px solid white;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    color: #222;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    /* centres the content */
+    padding: 20px;
+}
+
+/* ID selector */
+#intro {
+    background-color: white;
+    border-left: 6px solid var(--pink);
+    padding: 15px 20px;
+    margin-bottom: 30px;
+}
+
+/* Box model: margin, border, padding */
+.card {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    border: 2px solid var(--main-color);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Flexbox row of cards */
+.card-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Pseudo-class: hover effect with transition */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* CSS Grid: 3 equal columns */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.tile {
+    background-color: var(--main-color);
+    color: white;
+    font-size: 1.3rem;
+    text-align: center;
+    padding: 40px 0;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.tile:hover {
+    background-color: var(--pink);
+}
+
+footer {
+    background-color: #134e4a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Media query: responsive layout for small screens */
+@media (max-width: 600px) {
+    .card-row {
+        flex-direction: column;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        text-align: center;
+    }
+}

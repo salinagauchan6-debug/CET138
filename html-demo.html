@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Demo</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Small extras for the form and figure on this page */
+        figure {
+            margin: 20px 0;
+        }
+
+        figcaption {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 8px;
+            border: 2px solid #c4b5fd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #f59e0b;
+        }
+
+        fieldset {
+            border: 2px solid #c4b5fd;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+        }
+
+        aside {
+            background: #fef3c7;
+            border-left: 6px solid #f59e0b;
+            padding: 5px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        article {
+            background: #ede9fe;
+            border-left: 6px solid #6366f1;
+            padding: 5px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>HTML Demo: Coffee Shop Page</h1>
+        <nav>
+            <a href="../html.html">&larr; Back to HTML section</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Welcome to <strong>Bean There</strong>, a small coffee shop serving
+                <em>fresh, locally roasted</em> coffee every day.
+            </p>
+            <figure>
+                <img src="coffee.jpg.jpg" alt="Front entrance of a coffee shop with a warmly lit counter inside"
+                    width="300">
+                <figcaption>Figure 1: Our shop</figcaption>
+            </figure>
+        </section>
+
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <h3>Opening hours</h3>
+            <ul>
+                <li>Monday to Friday: 7am - 6pm</li>
+                <li>Saturday and Sunday: 9am - 4pm</li>
+            </ul>
+
+            <h3>How to order</h3>
+            <ol>
+                <li>Choose a drink from the table below.</li>
+                <li>Pick a size.</li>
+                <li>Pay at the counter.</li>
+            </ol>
+
+            <table>
+                <caption>Drinks and prices</caption>
+                <thead>
+                    <tr>
+                        <th>Drink</th>
+                        <th>Small</th>
+                        <th>Large</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Espresso</td>
+                        <td>$2.50</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td>Latte</td>
+                        <td>$3.50</td>
+                        <td>$4.50</td>
+                    </tr>
+                    <tr>
+                        <td>Cappuccino</td>
+                        <td>$3.50</td>
+                        <td>$4.50</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <article>
+            <h2>Latest News</h2>
+            <p>We now offer oat and almond milk at no extra charge.</p>
+        </article>
+
+        <aside>
+            <h2>Did you know?</h2>
+            <p>Espresso is the base for most coffee drinks, including lattes.</p>
+        </aside>
+
+        <section id="contact">
+            <h2>Contact / Order Form</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Full name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" minlength="6">
+                </p>
+                <p>
+                    <label for="qty">Number of drinks:</label><br>
+                    <input type="number" id="qty" name="qty" min="1" max="10" value="1">
+                </p>
+                <p>
+                    <label for="date">Pick-up date:</label><br>
+                    <input type="date" id="date" name="date">
+                </p>
+                <p>
+                    <label for="drink">Drink:</label><br>
+                    <select id="drink" name="drink">
+                        <option value="espresso">Espresso</option>
+                        <option value="latte">Latte</option>
+                        <option value="cappuccino">Cappuccino</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Size</legend>
+                    <label><input type="radio" name="size" value="small" checked> Small</label>
+                    <label><input type="radio" name="size" value="large"> Large</label>
+                </fieldset>
+                <p>
+                    <label><input type="checkbox" name="takeaway"> Takeaway</label>
+                </p>
+                <p>
+                    <label for="notes">Special requests:</label><br>
+                    <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+                </p>
+                <button type="submit">Send order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>HTML demo for CET138 | Salina Gauchan | BJ29HP</p>
+    </footer>
+</body>
+
+</html>

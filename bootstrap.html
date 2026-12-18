@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap | My Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Salina Gauchan - Full Stack Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="full-stack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html" class="active">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Bootstrap Framework</h2>
+        <p>
+            Bootstrap is a free front-end framework made up of ready-made CSS classes
+            and JavaScript components. Instead of writing all the CSS myself, I add
+            Bootstrap classes to my HTML elements to get a responsive grid, styled
+            buttons, forms, navigation bars, cards and more. It is mobile-first,
+            which means layouts are designed for small screens and then expanded for
+            larger ones.
+        </p>
+
+        <h3>Working example</h3>
+        <p>
+            <a href="demos/bootstrap-demo.html">Open the Bootstrap demo page</a>
+            (requires an internet connection to load Bootstrap)
+        </p>
+
+        <h3>What the demo shows and why</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Classes used</th>
+                    <th>What it does</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Adding Bootstrap</td>
+                    <td>CDN <code>&lt;link&gt;</code> and <code>&lt;script&gt;</code></td>
+                    <td>Loads Bootstrap's CSS and JavaScript without downloading anything.</td>
+                </tr>
+                <tr>
+                    <td>Container and grid</td>
+                    <td><code>container</code>, <code>row</code>, <code>col-12 col-md-6 col-lg-4</code></td>
+                    <td>A 12-column grid. Columns are full width on phones, half width on medium screens and a third of
+                        the width on large screens.</td>
+                </tr>
+                <tr>
+                    <td>Navbar</td>
+                    <td><code>navbar navbar-expand-lg</code>, <code>navbar-toggler</code></td>
+                    <td>A responsive menu that collapses into a hamburger button on small screens.</td>
+                </tr>
+                <tr>
+                    <td>Cards</td>
+                    <td><code>card</code>, <code>card-header</code>, <code>card-body</code></td>
+                    <td>Flexible content boxes for things like products or profiles.</td>
+                </tr>
+                <tr>
+                    <td>Buttons and alerts</td>
+                    <td><code>btn btn-primary</code>, <code>alert alert-success</code></td>
+                    <td>Pre-styled components with colour variants.</td>
+                </tr>
+                <tr>
+                    <td>Forms</td>
+                    <td><code>form-control</code>, <code>form-label</code>, <code>form-select</code></td>
+                    <td>Clean, consistent, responsive form fields.</td>
+                </tr>
+                <tr>
+                    <td>Modal</td>
+                    <td><code>modal</code>, <code>data-bs-toggle="modal"</code></td>
+                    <td>A pop-up dialog opened by a button, with no JavaScript written by me.</td>
+                </tr>
+                <tr>
+                    <td>Utilities</td>
+                    <td><code>mt-4</code>, <code>py-5</code>, <code>text-center</code>, <code>bg-primary</code></td>
+                    <td>Small helper classes for spacing, text alignment and colours.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>How the demo works</h3>
+        <p>
+            The demo page links to Bootstrap's stylesheet in the head and its
+            JavaScript bundle at the bottom of the body. After that, nothing is
+            styled by hand: every effect comes from classes. The grid wraps content
+            in a container, then a row, then columns, and the breakpoint classes (such
+            as <code>col-md-6</code>) decide how many columns each item takes on
+            different screen sizes. Components like the navbar toggle and the modal
+            work through <code>data-bs-</code> attributes that Bootstrap's JavaScript
+            reads automatically. Try narrowing the browser to see the menu collapse
+            and the cards stack.
+        </p>
+
+        <h3>Bootstrap vs writing my own CSS</h3>
+        <p>
+            Bootstrap is much faster for building consistent, responsive pages and
+            works well across browsers. The trade-off is that sites can look similar
+            unless the framework is customised, and it adds extra code that a hand
+            written stylesheet would not need. In my CSS section I wrote everything
+            myself, which gives full control. Bootstrap gives speed.
+        </p>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development | Salina Gauchan | BJ29HP</p>
+    </footer>
+</body>
+
+</html>

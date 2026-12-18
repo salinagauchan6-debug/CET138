@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML | My Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Salina Gauchan - Full Stack Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="full-stack.html">Full Stack</a>
+            <a href="html.html" class="active">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>HTML</h2>
+        <p>
+            HTML (HyperText Markup Language) is the language that gives a web page its
+            structure and content. It uses elements, written as tags, to tell the
+            browser what each piece of content is: a heading, a paragraph, a link, an
+            image, a form and so on. HTML does not control how the page looks (that is
+            CSS) or how it behaves (that is JavaScript).
+        </p>
+
+        <h3>Working example</h3>
+        <p>
+            <a href="demos/html-demo.html">Open the HTML demo page</a>
+        </p>
+
+        <h3>What the demo shows and why</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Elements used</th>
+                    <th>Why it matters</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Semantic layout</td>
+                    <td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+                        <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>,
+                        <code>&lt;footer&gt;</code></td>
+                    <td>Describes the purpose of each area, which helps screen readers, search engines and other
+                        developers understand the page.</td>
+                </tr>
+                <tr>
+                    <td>Headings and text</td>
+                    <td><code>&lt;h1&gt;</code> to <code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code>,
+                        <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code></td>
+                    <td>Creates a clear outline of the page, with one h1 and sub-headings in order.</td>
+                </tr>
+                <tr>
+                    <td>Lists</td>
+                    <td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td>
+                    <td>Groups related items. Unordered lists are for items with no order, ordered lists for steps.</td>
+                </tr>
+                <tr>
+                    <td>Links</td>
+                    <td><code>&lt;a href&gt;</code></td>
+                    <td>Connects pages together, which is what makes the web a web.</td>
+                </tr>
+                <tr>
+                    <td>Images</td>
+                    <td><code>&lt;figure&gt;</code>, <code>&lt;img alt&gt;</code>, <code>&lt;figcaption&gt;</code></td>
+                    <td>The alt text describes the image for people who cannot see it. figure and figcaption link an
+                        image to its caption.</td>
+                </tr>
+                <tr>
+                    <td>Table</td>
+                    <td><code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>,
+                        <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td>
+                    <td>Displays data in rows and columns. Tables should be used for data, not for page layout.</td>
+                </tr>
+                <tr>
+                    <td>Form</td>
+                    <td><code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code> (several
+                        types), <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;button&gt;</code>
+                    </td>
+                    <td>Collects user input. Labels make the form accessible, and input types and the required attribute
+                        give built-in validation.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>How the demo works</h3>
+        <p>
+            The demo is a coffee shop page built from semantic HTML. The page is
+            split into sections with meaningful elements rather than generic boxes.
+            The form uses different input types, such as email, password, number and
+            date, and the browser automatically shows the right keyboard or date
+            picker and checks the values. The required attribute stops the form being
+            submitted while key fields are empty. The colours come from the site
+            stylesheet, but all of the structure comes from the HTML itself.
+        </p>
+
+        <h3>What I learned</h3>
+        <p>
+            Good HTML is about choosing the element that matches the meaning of the
+            content, not just how it looks. Using semantic elements and alt text makes
+            a page easier to maintain, more accessible, and better for search engines.
+        </p>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development | Salina Gauchan | BJ29HP</p>
+    </footer>
+</body>
+
+</html>

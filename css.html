@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS | My Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Salina Gauchan - Full Stack Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="full-stack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html" class="active">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>CSS</h2>
+        <p>
+            CSS (Cascading Style Sheets) controls how HTML content looks: colours,
+            fonts, spacing and layout. HTML provides the structure, and CSS styles it.
+            Keeping them separate means one stylesheet can control the look of an
+            entire website.
+        </p>
+
+        <h3>Working example</h3>
+        <p>
+            <a href="demos/css-demo.html">Open the CSS demo page</a>
+            (styled by <code>demos/css-demo.css</code>)
+        </p>
+
+        <h3>What the demo shows and why</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Example from the demo</th>
+                    <th>What it does</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>External stylesheet</td>
+                    <td><code>&lt;link rel="stylesheet" href="css-demo.css"&gt;</code></td>
+                    <td>Keeps styling out of the HTML so it is reusable and easy to maintain.</td>
+                </tr>
+                <tr>
+                    <td>Selectors</td>
+                    <td>Element (<code>h1</code>), class (<code>.card</code>), id (<code>#intro</code>), descendant
+                        (<code>nav a</code>)</td>
+                    <td>Choose which elements a rule applies to, from broad to very specific.</td>
+                </tr>
+                <tr>
+                    <td>CSS variables</td>
+                    <td><code>--main-color</code> in <code>:root</code></td>
+                    <td>Store a colour once and reuse it, so a theme can be changed in one place.</td>
+                </tr>
+                <tr>
+                    <td>Box model</td>
+                    <td><code>margin</code>, <code>border</code>, <code>padding</code></td>
+                    <td>Every element is a box: content, then padding, border and margin around it.</td>
+                </tr>
+                <tr>
+                    <td>Flexbox</td>
+                    <td><code>display: flex</code> on the nav and card row</td>
+                    <td>Arranges items in a row and spaces them evenly, wrapping when needed.</td>
+                </tr>
+                <tr>
+                    <td>Grid</td>
+                    <td><code>display: grid</code> on the gallery</td>
+                    <td>Creates a two-dimensional layout of rows and columns.</td>
+                </tr>
+                <tr>
+                    <td>Hover and transition</td>
+                    <td><code>.card:hover</code>, <code>transition</code></td>
+                    <td>Adds smooth visual feedback when the mouse moves over an element.</td>
+                </tr>
+                <tr>
+                    <td>Media query</td>
+                    <td><code>@media (max-width: 600px)</code></td>
+                    <td>Changes the layout on small screens, which is the basis of responsive design.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>How the demo works</h3>
+        <p>
+            The demo page is plain HTML linked to one stylesheet. Each rule in the
+            stylesheet has a selector and a set of properties. When there is a
+            conflict, the browser decides using the cascade: more specific selectors
+            win over general ones, and later rules win over earlier ones. Try
+            resizing the browser window while viewing the demo. Below 600px wide, the
+            cards stack into a single column and the gallery changes from three
+            columns to one, which is the media query at work.
+        </p>
+
+        <h3>CSS used on this portfolio</h3>
+        <p>
+            This whole website is also an example of CSS. Every page links to the same
+            file, <code>style.css</code>, which controls the purple header, the
+            gradient cards on the home page, the table styling and the responsive
+            layout. Changing one colour variable at the top of that file restyles all
+            six pages at once.
+        </p>
+
+        <h3>What I learned</h3>
+        <p>
+            CSS makes a website look professional and work on every screen size.
+            Flexbox is best for arranging items in one direction, Grid is best for
+            full layouts, and variables and external stylesheets keep the code
+            organised.
+        </p>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development | Salina Gauchan | BJ29HP</p>
+    </footer>
+</body>
+
+</html>

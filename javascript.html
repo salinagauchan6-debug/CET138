@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript | My Full Stack Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Salina Gauchan - Full Stack Portfolio</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="full-stack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html" class="active">JavaScript</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>JavaScript</h2>
+        <p>
+            JavaScript is the programming language of the web. HTML provides the
+            structure and CSS provides the style, while JavaScript adds behaviour: it
+            reacts to what the user does, changes the page without reloading it,
+            checks form input and works with data. It runs directly in the browser,
+            and with Node.js it can also run on the server.
+        </p>
+
+        <h3>Working example</h3>
+        <p>
+            <a href="demos/javascript-demo.html">Open the JavaScript demo page</a>
+            (code in <code>demos/javascript-demo.js</code>)
+        </p>
+
+        <h3>What the demo shows and why</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Demo</th>
+                    <th>Concepts used</th>
+                    <th>What it does</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1. Counter</td>
+                    <td>Variables, functions, <code>addEventListener</code>, <code>textContent</code>, if / else if /
+                        else</td>
+                    <td>Buttons change a number and its colour depending on whether it is positive, negative or zero.
+                    </td>
+                </tr>
+                <tr>
+                    <td>2. Form validation</td>
+                    <td>Submit event, <code>preventDefault()</code>, string length, regular expression, conditions</td>
+                    <td>Checks the name, email and password before accepting the form and shows an error message next to
+                        each wrong field.</td>
+                </tr>
+                <tr>
+                    <td>3. To-do list</td>
+                    <td>Arrays of objects, <code>forEach</code>, <code>filter</code>, <code>createElement</code>,
+                        <code>appendChild</code>, <code>splice</code></td>
+                    <td>Add tasks, click to mark them done, delete them, and see how many are left.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>How the demo works</h3>
+        <p>
+            <strong>The DOM:</strong> when the browser loads the HTML it builds the
+            Document Object Model, a tree of objects representing every element.
+            JavaScript finds elements with <code>document.getElementById</code> and
+            then changes them, for example by setting their text or adding a class.
+        </p>
+        <p>
+            <strong>Events:</strong> <code>addEventListener</code> tells the browser
+            to run a function when something happens, such as a click, a key press or
+            a form submission. In the counter, each button has a click listener that
+            changes the <code>count</code> variable and then calls
+            <code>updateCount()</code> to refresh the screen.
+        </p>
+        <p>
+            <strong>Validation:</strong> the form listens for the submit event and
+            stops the normal submission with <code>event.preventDefault()</code>. It
+            then checks each field. If one is wrong, it writes an error message and
+            sets a <code>valid</code> flag to false. Only when every check passes does
+            it show the success message.
+        </p>
+        <p>
+            <strong>The to-do list:</strong> the tasks are stored in an array of
+            objects, each with some text and a done value. A function called
+            <code>renderTasks()</code> clears the list and rebuilds it from the array
+            using a loop. Because every change (add, toggle, delete) updates the array
+            and then calls the same function, the screen always matches the data.
+        </p>
+
+        <h3>What I learned</h3>
+        <p>
+            JavaScript makes pages interactive. The most important idea was keeping
+            the data (variables and arrays) separate from what is shown on screen, and
+            updating the screen from the data. Validating input in the browser also
+            gives users instant feedback, although a real application must validate
+            on the server too, which links back to the full stack section.
+        </p>
+    </main>
+
+    <footer>
+        <p>CET138 Full Stack Development | Salina Gauchan | BJ29HP</p>
+    </footer>
+</body>
+
+</html>
